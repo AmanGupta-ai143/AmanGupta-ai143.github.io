@@ -124,6 +124,38 @@ export const achievements: Achievement[] = [
     detail: 'Completed — designed by Jio Institute.',
     laurel: 'Completed',
   },
+  {
+    id: 'google-prompting-essentials',
+    title: 'Google Prompting Essentials',
+    org: 'Google · Coursera',
+    detail: 'Completed the 4-course specialization on AI prompting — 16 Nov 2026.',
+    laurel: 'Completed',
+    link: '/assets/certificates/google-prompting-essentials-coursera.pdf',
+  },
+  {
+    id: 'ey-microsoft-ai-skills',
+    title: 'EY-Microsoft AI Skills Passport',
+    org: 'EY · Microsoft',
+    detail: 'Completed the general and employability sections of the AI Skills Passport.',
+    laurel: 'Completed',
+    link: '/assets/certificates/ey-microsoft-ai-skills-passport.pdf',
+  },
+  {
+    id: 'google-ads-ai-performance',
+    title: 'AI-Powered Performance Ads',
+    org: 'Google Ads',
+    detail: 'Certified on 12 Nov 2026 — valid until 12 Nov 2027.',
+    laurel: 'Certified',
+    link: '/assets/certificates/google-ads-ai-powered-performance.pdf',
+  },
+  {
+    id: 'claude-code-in-action',
+    title: 'Claude Code in Action',
+    org: 'Claude Academy',
+    detail: 'Course completion badge issued on 19 Nov 2026.',
+    laurel: 'Completed',
+    link: '/assets/certificates/claude-academy-claude-code-in-action.pdf',
+  },
 ];
 
 export type Certification = { issuer: string; name: string; link?: string };
