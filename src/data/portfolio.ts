@@ -123,6 +123,7 @@ export const achievements: Achievement[] = [
     org: 'AI Classroom · JioPC',
     detail: 'Completed — designed by Jio Institute.',
     laurel: 'Completed',
+    link: '/assets/certificates/ai-foundation-jiopc.jpeg',
   },
   {
     id: 'google-prompting-essentials',
@@ -161,7 +162,7 @@ export const achievements: Achievement[] = [
 export type Certification = { issuer: string; name: string; link?: string };
 
 export const certifications: Certification[] = [
-  { issuer: 'AI Classroom · JioPC', name: 'AI Foundation Course (designed by Jio Institute)' },
+  { issuer: 'AI Classroom · JioPC', name: 'AI Foundation Course (designed by Jio Institute)', link: '/assets/certificates/ai-foundation-jiopc.jpeg' },
   { issuer: 'Simplilearn · Google Cloud', name: 'Introduction to Generative AI Studio', link: '/assets/certificates/generative-ai-studio-simplilearn.pdf' },
   { issuer: 'nasscom FutureSkills Prime', name: 'Yuva AI for All', link: '/assets/certificates/yuva-ai-for-all-nasscom.pdf' },
   { issuer: 'Dubai Future Foundation', name: 'One Million Prompters', link: '/assets/certificates/one-million-prompters-dubai.pdf' },
