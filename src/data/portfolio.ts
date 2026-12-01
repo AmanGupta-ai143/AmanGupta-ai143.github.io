@@ -130,6 +130,17 @@ export type Certification = { issuer: string; name: string; link?: string };
 
 export const certifications: Certification[] = [
   { issuer: 'AI Classroom · JioPC', name: 'AI Foundation Course (designed by Jio Institute)' },
+  { issuer: 'Simplilearn · Google Cloud', name: 'Introduction to Generative AI Studio', link: '/assets/certificates/generative-ai-studio-simplilearn.pdf' },
+  { issuer: 'nasscom FutureSkills Prime', name: 'Yuva AI for All', link: '/assets/certificates/yuva-ai-for-all-nasscom.pdf' },
+  { issuer: 'Dubai Future Foundation', name: 'One Million Prompters', link: '/assets/certificates/one-million-prompters-dubai.pdf' },
+  { issuer: 'be10x', name: 'AI Tools & Claude Workshop', link: '/assets/certificates/ai-tools-claude-workshop-be10x.pdf' },
+  { issuer: 'EY · Microsoft', name: 'EY-Microsoft AI Skills Passport', link: '/assets/certificates/ey-microsoft-ai-skills-passport.pdf' },
+  { issuer: 'Claude Academy', name: 'AI Fluency: Framework and Foundations', link: '/assets/certificates/claude-academy-ai-fluency.pdf' },
+  { issuer: 'Claude Academy', name: 'Claude 101', link: '/assets/certificates/claude-academy-claude-101.pdf' },
+  { issuer: 'Claude Academy', name: 'Claude Code in Action', link: '/assets/certificates/claude-academy-claude-code-in-action.pdf' },
+  { issuer: 'Claude Academy', name: 'Claude on Google Cloud', link: '/assets/certificates/claude-academy-claude-on-google-cloud.pdf' },
+  { issuer: 'Google · Coursera', name: 'Google Prompting Essentials', link: '/assets/certificates/google-prompting-essentials-coursera.pdf' },
+  { issuer: 'Google Ads', name: 'AI-Powered Performance Ads Certification', link: '/assets/certificates/google-ads-ai-powered-performance.pdf' },
 ];
 
 export type Skill = { name: string; mono: string; note?: string };
@@ -393,6 +404,6 @@ export const sectionMeta: Record<SectionId, { nav: string; card: string; meta: s
   originals: { nav: 'Originals', card: 'My Projects', meta: `${projects.length} Original • ${projects[0].year}`, palette: crimson },
   picks: { nav: 'Top Picks', card: 'Top Picks', meta: `Top ${topPicks.length} from the resume`, palette: jade },
   skills: { nav: 'Skills', card: 'My Skills', meta: `${skillCategories.length} Categories`, palette: ocean },
-  moments: { nav: 'Moments', card: 'My Achievements', meta: `${achievements.length} Moments • ${certifications.length} Certification`, palette: crimson },
+  moments: { nav: 'Moments', card: 'My Achievements', meta: `${achievements.length} Moments • ${certifications.length} Certification${certifications.length === 1 ? '' : 's'}`, palette: crimson },
   story: { nav: 'Resume', card: 'The Full Story', meta: 'Resume • View & download', palette: violet },
 };
